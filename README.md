@@ -14,7 +14,7 @@
 
 - [MedTip AI 교육](projects/lecture/README.md): 오프라인 HTML 교재와 실습. 자료 찾기부터 스킬·예약·검토·발송 승인까지 따라가는 흐름입니다.
 - [PJ-WBS](projects/pj-wbs/README.md): 변경을 영향에 따라 분류하고 설계 승인, 검증, 병합 결정을 분리하는 Git 기반 프레임워크입니다. 가상 변경 카드 3건을 포함합니다.
-- [코딩 에이전트 운영 설계와 스킬 사용](projects/agent-design/README.md): 에이전트 역할·권한을 분리하고, 단순 화면 수정과 기능·출력 변경을 가르는 스킬 판단 예시를 담았습니다.
+- [AI 협업 시스템 설계·구현](projects/agent-design/README.md): Hermes의 에이전트 역할과 실행 환경, ChatGPT 스킬·규칙 관리, 일반 ChatGPT 채팅에서 Slack을 거쳐 로컬 에이전트로 이어지는 연동을 설계했습니다.
 
 ## 추가 개발 사례
 
