@@ -2,16 +2,7 @@
 
 [개요](README.md)
 
-```mermaid
-flowchart LR
-  A[공개 RSS·게시판 목록<br/>사용자 제공 파일] --> B[수집]
-  B --> C[(SQLite<br/>원본·버전·수집 이력)]
-  C --> D[규칙 기반 1차 추천]
-  E[AI 제안] -.승인 전 제안.-> F
-  D --> F[로컬 웹 화면<br/>담당자 검토·수정]
-  F --> G[회차 확정<br/>결과 고정]
-  G --> H[메일용 HTML]
-```
+![자료 수집부터 편집자 확인과 HTML 확정까지](assets/editorial-process.svg)
 
 | 부분 | 하는 일 |
 |---|---|

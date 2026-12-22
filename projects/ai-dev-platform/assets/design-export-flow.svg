@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="242" viewBox="0 0 940 242" role="img" aria-labelledby="title desc">
+<title id="title">AI 개발 지원 | 하나의 화면 설계를 두 방식으로 활용</title><desc id="desc">화면 구조를 다시 해석하는 대신, 개발용 데이터와 검토용 그림으로 변환합니다. 화면 설계 입력 화면 요소와 구조 같은 설계 자료를 사용. JSON 결과 구조를 데이터로 보존 후속 개발에서 활용. SVG 결과 렌더링할 그림으로 변환 팀이 화면을 검토. JSON과 SVG는 같은 입력에서 나오는 별도 결과물입니다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#486e83"/></marker></defs>
+<rect x="1" y="1" width="938" height="240" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="25" y="36" font-size="23" font-weight="700">AI 개발 지원 | 하나의 화면 설계를 두 방식으로 활용</text><text x="25" y="60" font-size="14" fill="#466075">화면 구조를 다시 해석하는 대신, 개발용 데이터와 검토용 그림으로 변환합니다.</text>
+<rect x="25" y="82" width="274.6666666666667" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="162.33333333333334" y="115" text-anchor="middle" font-size="17" font-weight="700">화면 설계 입력</text><text x="162.33333333333334" y="142" text-anchor="middle" font-size="13" fill="#466075">화면 요소와 구조</text><text x="162.33333333333334" y="161" text-anchor="middle" font-size="13" fill="#466075">같은 설계 자료를 사용</text>
+<rect x="332.6666666666667" y="82" width="274.6666666666667" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="470" y="115" text-anchor="middle" font-size="17" font-weight="700">JSON 결과</text><text x="470" y="142" text-anchor="middle" font-size="13" fill="#466075">구조를 데이터로 보존</text><text x="470" y="161" text-anchor="middle" font-size="13" fill="#466075">후속 개발에서 활용</text>
+<rect x="640.3333333333334" y="82" width="274.6666666666667" height="100" rx="11" fill="#e4f3ed" stroke="#a4cabc"/>
+<text x="777.6666666666667" y="115" text-anchor="middle" font-size="17" font-weight="700">SVG 결과</text><text x="777.6666666666667" y="142" text-anchor="middle" font-size="13" fill="#466075">렌더링할 그림으로 변환</text><text x="777.6666666666667" y="161" text-anchor="middle" font-size="13" fill="#466075">팀이 화면을 검토</text>
+<rect x="25" y="195" width="890" height="34" rx="8" fill="#eaf3f2"/><text x="38" y="217" font-size="14" fill="#24594d">JSON과 SVG는 같은 입력에서 나오는 별도 결과물입니다.</text>
+</g><g fill="none" stroke="#486e83" stroke-width="2"><path d="M303 115H329" marker-end="url(#arr)"/><path d="M165 182V190H775V183" marker-end="url(#arr)"/></g></svg>

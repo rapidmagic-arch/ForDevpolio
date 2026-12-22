@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="242" viewBox="0 0 940 242" role="img" aria-labelledby="title desc">
+<title id="title">차세대 시스템 | 해외법인 오픈 지원 과정</title><desc id="desc">건설 파트 PL이 개발과 오픈 지원을 함께 진행한 범위입니다. 요구·일정 정리 법인별 준비 범위와 진행 상황 파악. 역할 배정 개발 업무와 소스 관리 책임 분담. 화면 개발 React 신규 화면 jQuery 기반 기능. 오픈 지원 법인별 오픈 대응 후속 건은 준비로 구분. 멕시코는 준비·대응, 체코·브라질은 오픈 지원, 슬로바키아와 국내 계열사는 후속 준비였습니다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#486e83"/></marker></defs>
+<rect x="1" y="1" width="938" height="240" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="25" y="36" font-size="23" font-weight="700">차세대 시스템 | 해외법인 오픈 지원 과정</text><text x="25" y="60" font-size="14" fill="#466075">건설 파트 PL이 개발과 오픈 지원을 함께 진행한 범위입니다.</text>
+<rect x="25" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="125" y="115" text-anchor="middle" font-size="17" font-weight="700">요구·일정 정리</text><text x="125" y="142" text-anchor="middle" font-size="13" fill="#466075">법인별 준비 범위와</text><text x="125" y="161" text-anchor="middle" font-size="13" fill="#466075">진행 상황 파악</text>
+<path d="M229 132H250" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="255" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="355" y="115" text-anchor="middle" font-size="17" font-weight="700">역할 배정</text><text x="355" y="142" text-anchor="middle" font-size="13" fill="#466075">개발 업무와 소스</text><text x="355" y="161" text-anchor="middle" font-size="13" fill="#466075">관리 책임 분담</text>
+<path d="M459 132H480" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="485" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="585" y="115" text-anchor="middle" font-size="17" font-weight="700">화면 개발</text><text x="585" y="142" text-anchor="middle" font-size="13" fill="#466075">React 신규 화면</text><text x="585" y="161" text-anchor="middle" font-size="13" fill="#466075">jQuery 기반 기능</text>
+<path d="M689 132H710" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="715" y="82" width="200" height="100" rx="11" fill="#e4f3ed" stroke="#a4cabc"/>
+<text x="815" y="115" text-anchor="middle" font-size="17" font-weight="700">오픈 지원</text><text x="815" y="142" text-anchor="middle" font-size="13" fill="#466075">법인별 오픈 대응</text><text x="815" y="161" text-anchor="middle" font-size="13" fill="#466075">후속 건은 준비로 구분</text>
+<rect x="25" y="195" width="890" height="34" rx="8" fill="#eaf3f2"/><text x="38" y="217" font-size="14" fill="#24594d">멕시코는 준비·대응, 체코·브라질은 오픈 지원, 슬로바키아와 국내 계열사는 후속 준비였습니다.</text>
+</g></svg>

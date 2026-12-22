@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="242" viewBox="0 0 940 242" role="img" aria-labelledby="title desc">
+<title id="title">MakeNewsCard | 수집에서 회차 확정까지</title><desc id="desc">자동화는 자료 정리와 추천을 맡고, 발행 결정은 편집자가 내립니다. 자료 수집 공개 목록·파일 회차와 출처 선택. 저장·추천 SQLite로 이력 보관 규칙·AI가 후보 제안. 편집자 검토 기사·제목·요약 수정 수록과 순위 결정. 미리보기·확정 양식 선택·검토 확정본과 HTML 보관. 원본·추천·편집 결정은 따로 저장합니다. HTML 내보내기는 외부 메일 발송이 아닙니다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#486e83"/></marker></defs>
+<rect x="1" y="1" width="938" height="240" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="25" y="36" font-size="23" font-weight="700">MakeNewsCard | 수집에서 회차 확정까지</text><text x="25" y="60" font-size="14" fill="#466075">자동화는 자료 정리와 추천을 맡고, 발행 결정은 편집자가 내립니다.</text>
+<rect x="25" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="125" y="115" text-anchor="middle" font-size="17" font-weight="700">자료 수집</text><text x="125" y="142" text-anchor="middle" font-size="13" fill="#466075">공개 목록·파일</text><text x="125" y="161" text-anchor="middle" font-size="13" fill="#466075">회차와 출처 선택</text>
+<path d="M229 132H250" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="255" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="355" y="115" text-anchor="middle" font-size="17" font-weight="700">저장·추천</text><text x="355" y="142" text-anchor="middle" font-size="13" fill="#466075">SQLite로 이력 보관</text><text x="355" y="161" text-anchor="middle" font-size="13" fill="#466075">규칙·AI가 후보 제안</text>
+<path d="M459 132H480" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="485" y="82" width="200" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="585" y="115" text-anchor="middle" font-size="17" font-weight="700">편집자 검토</text><text x="585" y="142" text-anchor="middle" font-size="13" fill="#466075">기사·제목·요약 수정</text><text x="585" y="161" text-anchor="middle" font-size="13" fill="#466075">수록과 순위 결정</text>
+<path d="M689 132H710" fill="none" stroke="#486e83" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="715" y="82" width="200" height="100" rx="11" fill="#e4f3ed" stroke="#a4cabc"/>
+<text x="815" y="115" text-anchor="middle" font-size="17" font-weight="700">미리보기·확정</text><text x="815" y="142" text-anchor="middle" font-size="13" fill="#466075">양식 선택·검토</text><text x="815" y="161" text-anchor="middle" font-size="13" fill="#466075">확정본과 HTML 보관</text>
+<rect x="25" y="195" width="890" height="34" rx="8" fill="#eaf3f2"/><text x="38" y="217" font-size="14" fill="#24594d">원본·추천·편집 결정은 따로 저장합니다. HTML 내보내기는 외부 메일 발송이 아닙니다.</text>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="242" viewBox="0 0 940 242" role="img" aria-labelledby="title desc">
+<title id="title">AI 협업 시스템 | 세 프로젝트가 맡은 일</title><desc id="desc">각 사례는 AI 협업의 다른 문제를 해결하며, 한 번에 실행되는 묶음은 아닙니다. HerWorkerConnect 누가 일을 맡는가 Hermes 역할·권한·인계. SkillStack 어떤 기준으로 일하는가 ChatGPT 스킬·규칙·예약. SlackMsgHelper-Hermes 요청과 결과를 어디로 보내는가 Slack과 Windows 데몬으로 중계. 역할 정의, 일하는 기준, 전달 경로를 나눠 관리합니다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#486e83"/></marker></defs>
+<rect x="1" y="1" width="938" height="240" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="25" y="36" font-size="23" font-weight="700">AI 협업 시스템 | 세 프로젝트가 맡은 일</text><text x="25" y="60" font-size="14" fill="#466075">각 사례는 AI 협업의 다른 문제를 해결하며, 한 번에 실행되는 묶음은 아닙니다.</text>
+<rect x="25" y="82" width="274.6666666666667" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="162.33333333333334" y="115" text-anchor="middle" font-size="17" font-weight="700">HerWorkerConnect</text><text x="162.33333333333334" y="142" text-anchor="middle" font-size="13" fill="#466075">누가 일을 맡는가</text><text x="162.33333333333334" y="161" text-anchor="middle" font-size="13" fill="#466075">Hermes 역할·권한·인계</text>
+<rect x="332.6666666666667" y="82" width="274.6666666666667" height="100" rx="11" fill="#fff" stroke="#c8d9e4"/>
+<text x="470" y="115" text-anchor="middle" font-size="17" font-weight="700">SkillStack</text><text x="470" y="142" text-anchor="middle" font-size="13" fill="#466075">어떤 기준으로 일하는가</text><text x="470" y="161" text-anchor="middle" font-size="13" fill="#466075">ChatGPT 스킬·규칙·예약</text>
+<rect x="640.3333333333334" y="82" width="274.6666666666667" height="100" rx="11" fill="#e4f3ed" stroke="#a4cabc"/>
+<text x="777.6666666666667" y="115" text-anchor="middle" font-size="17" font-weight="700">SlackMsgHelper-Hermes</text><text x="777.6666666666667" y="142" text-anchor="middle" font-size="13" fill="#466075">요청과 결과를 어디로 보내는가</text><text x="777.6666666666667" y="161" text-anchor="middle" font-size="13" fill="#466075">Slack과 Windows 데몬으로 중계</text>
+<rect x="25" y="195" width="890" height="34" rx="8" fill="#eaf3f2"/><text x="38" y="217" font-size="14" fill="#24594d">역할 정의, 일하는 기준, 전달 경로를 나눠 관리합니다.</text>
+</g></svg>
