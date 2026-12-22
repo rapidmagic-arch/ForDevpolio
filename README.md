@@ -60,11 +60,11 @@ Hermes 역할과 권한, ChatGPT 스킬·규칙 관리, Slack을 통한 로컬 �
 
 <a href="projects/agent-design/README.md"><img src="projects/agent-design/assets/collaboration-map.svg" alt="Hermes 역할, SkillStack, Slack 연동을 나눈 AI 협업 시스템 관계도" width="500"></a>
 
-### [-DoGuideDev](projects/do-guide-dev/README.md)
+### [DevGuide Lab](projects/do-guide-dev/README.md)
 
 AI 개발에서 설계·구현·리뷰 단계별로 따를 규칙을 만들었습니다. 실제 작업에 적용해 시험하고, 맞지 않는 규칙은 수정한 뒤 다시 확인합니다.
 
-<a href="projects/do-guide-dev/README.md"><img src="projects/do-guide-dev/assets/development-rules-flow.svg" alt="설계·구현·리뷰 규칙을 적용하고 필요 시 수정하는 -DoGuideDev 흐름" width="500"></a>
+<a href="projects/do-guide-dev/README.md"><img src="projects/do-guide-dev/assets/development-rules-flow.svg" alt="설계·구현·리뷰 규칙을 적용하고 필요 시 수정하는 DevGuide Lab 흐름" width="500"></a>
 
 ### [별빛 여관 | RPG 대화형 사주 & 타로 리딩](projects/starlight-inn/README.md)
 

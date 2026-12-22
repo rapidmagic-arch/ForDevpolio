@@ -1,4 +1,4 @@
-# -DoGuideDev | AI 개발에서 설계·구현·리뷰 규칙 만들기
+# DevGuide Lab | AI 개발에서 설계·구현·리뷰 규칙 만들기
 
 [포트폴리오 홈](../../README.md)
 
