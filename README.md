@@ -57,7 +57,9 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 #### [메디팁 뉴스카드](projects/newscard/README.md)
 
-메디팁의 내부 뉴스레터 편집 업무를 대상으로 수주 전에 제안하기 위해 제작한 도구입니다. **AI 추천과 편집자의 결정을 분리**했습니다. 원문을 다시 확인해도 편집자가 수정한 값은 유지됩니다.
+메디팁의 내부 뉴스레터 편집 업무를 대상으로 수주 전에 제안하기 위해 만든 도구입니다.
+
+**AI 추천과 편집 결정을 분리**해 원문을 다시 확인해도 편집자가 수정한 값은 유지됩니다.
 
 <a href="projects/newscard/README.md"><img src="projects/newscard/assets/collection-screen.png" alt="MakeNewsCard 자료 수집 화면" width="500"></a>
 
