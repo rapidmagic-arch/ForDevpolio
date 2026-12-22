@@ -6,7 +6,7 @@
 
 | 사례 | 읽어볼 내용 |
 | --- | --- |
-| [해외 생산기지 SCM](projects/scm-shipping/README.md) | 출하 파트를 1인 담당하고 입고부터 출하확정까지 연결했습니다. 이력서에 기록한 개선은 한 달치 수작업을 평균 5일로 줄인 것입니다. 전체 물류 리드타임과는 다른 지표입니다. |
+| [해외 생산기지 SCM](projects/scm-shipping/README.md) | 출하 파트를 1인 담당하고 입고부터 출하확정까지 연결했습니다. 이력서에 기록한 개선은 한 달치 수작업을 평균 5일로 줄인 것입니다. |
 | [MakeNewsCard 뉴스레터 MVP](projects/newscard/README.md) | AI는 기사와 요약을 추천하고, 담당자가 최종 수록을 결정합니다. 원본을 다시 확인해도 사람이 편집한 값은 남도록 설계했습니다. |
 | [차세대 결제 시스템 PL](projects/payments-pl/README.md) | 해외법인별 오픈 준비·대응과 React 신규 화면 개발을 병행했습니다. 완료 지원과 후속 준비 범위를 나눠 정리했습니다. |
 
@@ -31,5 +31,3 @@
 ## 연락
 
 rapidmagic@gmail.com
-
-[공개 전 근거·검증 체크리스트](docs/evidence-checklist.md)
