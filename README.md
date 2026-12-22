@@ -1,25 +1,29 @@
-# 김대혁 | ERP·SCM 프로젝트 리드 · 업무 자동화 개발자
+# 김대혁 | 개발 포트폴리오
 
-반복되는 업무를 시스템으로 옮기고, 자동화 결과는 사람이 검토하고 결정할 수 있게 설계합니다. ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 제조·물류 업무에서는 작업 흐름을 연결했고, 해외법인 결제에서는 건설 파트 PL로 개발과 오픈을 지원했습니다. 최근에는 같은 관점으로 업무용 AI 자동화 도구와 실습 교재를 만들고 있습니다.
+**ERP·SCM 프로젝트 리드 · 업무 자동화 개발자**
 
-## 대표 사례
+ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 반복 작업을 시스템으로 연결하고, 자동화 결과는 담당자가 직접 검토하고 결정할 수 있게 설계합니다.
 
-| 사례 | 읽어볼 내용 |
-| --- | --- |
-| [해외 생산기지 SCM](projects/scm-shipping/README.md) | 출하 파트를 1인 담당하고 입고부터 출하확정까지 연결했습니다. 이력서에 기록한 개선은 한 달치 수작업을 평균 5일로 줄인 것입니다. |
-| [MakeNewsCard 뉴스레터 MVP](projects/newscard/README.md) | AI는 기사와 요약을 추천하고, 담당자가 최종 수록을 결정합니다. 원본을 다시 확인해도 사람이 편집한 값은 남도록 설계했습니다. |
-| [차세대 결제 시스템 PL](projects/payments-pl/README.md) | 해외법인별 오픈 준비·대응과 React 신규 화면 개발을 병행했습니다. 완료 지원과 후속 준비 범위를 나눠 정리했습니다. |
+## 대표 프로젝트
 
-## 교육과 AI 협업 방식
+- [해외 생산기지 SCM](projects/scm-shipping/README.md)  
+  출하 파트 개발을 1인 담당했습니다. 배차 입력과 엑셀 정리를 연결해 **한 달치 수작업을 평균 5일로** 줄였습니다.
+- [MakeNewsCard 뉴스레터 MVP](projects/newscard/README.md)  
+  **AI 추천과 편집자의 결정을 분리**했습니다. 원문을 다시 확인해도 편집자가 수정한 값은 유지됩니다.
+- [차세대 결제 시스템 PL](projects/payments-pl/README.md)  
+  **해외법인 오픈 준비·대응**과 React 신규 화면 개발을 병행했습니다.
 
-- [MedTip AI 교육](projects/lecture/README.md): 오프라인 HTML 교재와 실습. 자료 찾기부터 스킬·예약·검토·발송 승인까지 따라가는 흐름입니다.
-- [PJ-WBS](projects/pj-wbs/README.md): 변경을 영향에 따라 분류하고 설계 승인, 검증, 병합 결정을 분리하는 Git 기반 프레임워크입니다. 가상 변경 카드 3건을 포함합니다.
-- [AI 협업 시스템 설계·구현](projects/agent-design/README.md): Hermes의 에이전트 역할과 실행 환경, ChatGPT 스킬·규칙 관리, 일반 ChatGPT 채팅에서 Slack을 거쳐 로컬 에이전트로 이어지는 연동을 설계했습니다.
+## 개발팀 운영과 AI 협업
 
-## 추가 개발 사례
+- [팀 업무관리 WBS](projects/team-wbs/README.md): 팀원별 Jira 이슈, 일정, 주간보고 자동화, 웹 메신저를 연결한 업무 도구.
+- [AI 협업 시스템](projects/agent-design/README.md): Hermes 역할·권한, ChatGPT 스킬·규칙 관리, Slack을 통한 로컬 에이전트 연결.
+- [PJ-WBS 변경관리](projects/pj-wbs/README.md): 변경 범위를 분류하고 설계 승인·검증·병합 결정을 구분하는 Git 프레임워크.
+- [MedTip AI 교육](projects/lecture/README.md): 웹 교재와 강의 자료, 스킬·예약·승인까지 따라가는 실습.
+
+## 추가 개발 경험
 
 - [AI 개발 지원 플랫폼](projects/ai-dev-platform/README.md): 데이터 딕셔너리와 화면 설계의 JSON·SVG 변환, 흐름도·DB 설계 도구.
-- [구입재·충당 재구축](projects/scm-allocation/README.md): 기존 1:1 작업을 다건 처리로 바꾸고, 조건에 맞는 건만 별도 자동 처리.
+- [구입재·충당 재구축](projects/scm-allocation/README.md): 기존 1:1 작업을 다건 처리로 바꾸고, 조건에 맞는 건만 자동 처리.
 
 ## 기술 스택
 
