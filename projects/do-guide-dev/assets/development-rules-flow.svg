@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="254" viewBox="0 0 940 254" role="img" aria-labelledby="title desc">
+<title id="title">-DoGuideDev | 개발 규칙을 만들고 시험하는 방법</title><desc id="desc">설계에서 목표와 변경 범위를 정하고, 구현 근거를 남긴 뒤 리뷰한다. 실제 작업에서 규칙이 맞지 않는 경우 수정하고 다시 시험한다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#45677d"/></marker></defs>
+<rect x="1" y="1" width="938" height="252" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="24" y="37" font-size="23" font-weight="700">-DoGuideDev | 설계·구현·리뷰 규칙 실험</text>
+<text x="25" y="62" font-size="14" fill="#486172">규칙을 작업에 써 보고, 필요한 경우에만 고칩니다.</text>
+<rect x="25" y="87" width="200" height="93" rx="11" fill="#fff" stroke="#c3d8e2"/><text x="125" y="119" font-size="17" font-weight="700" text-anchor="middle">설계</text><text x="125" y="143" font-size="13" fill="#486172" text-anchor="middle">목표·변경 범위</text><text x="125" y="161" font-size="13" fill="#486172" text-anchor="middle">완료 기준 정리</text>
+<path d="M226 130H248" fill="none" stroke="#45677d" stroke-width="2"  marker-end="url(#arr)"/><rect x="253" y="87" width="200" height="93" rx="11" fill="#fff" stroke="#c3d8e2"/><text x="353" y="119" font-size="17" font-weight="700" text-anchor="middle">구현</text><text x="353" y="143" font-size="13" fill="#486172" text-anchor="middle">정한 범위대로 개발</text><text x="353" y="161" font-size="13" fill="#486172" text-anchor="middle">변경·테스트 근거 기록</text>
+<path d="M454 130H476" fill="none" stroke="#45677d" stroke-width="2"  marker-end="url(#arr)"/><rect x="481" y="87" width="200" height="93" rx="11" fill="#fff" stroke="#c3d8e2"/><text x="581" y="119" font-size="17" font-weight="700" text-anchor="middle">리뷰</text><text x="581" y="143" font-size="13" fill="#486172" text-anchor="middle">설계와 결과 대조</text><text x="581" y="161" font-size="13" fill="#486172" text-anchor="middle">검증과 승인 분리</text>
+<path d="M682 130H704" fill="none" stroke="#45677d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/><rect x="709" y="87" width="200" height="93" rx="11" fill="#e8f4ef" stroke="#c3d8e2"/><text x="809" y="119" font-size="17" font-weight="700" text-anchor="middle">규칙 다시 보기</text><text x="809" y="143" font-size="13" fill="#486172" text-anchor="middle">문제가 생긴 규칙만</text><text x="809" y="161" font-size="13" fill="#486172" text-anchor="middle">수정한 뒤 재시험</text>
+<path d="M809 180V202H125V185" fill="none" stroke="#45677d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<text x="470" y="231" font-size="14" fill="#286556" text-anchor="middle">다음 작업에 다시 적용 · 규칙은 현재 시험 중</text>
+</g></svg>
