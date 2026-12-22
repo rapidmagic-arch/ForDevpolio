@@ -14,7 +14,8 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 | --- | --- |
 | [대표 프로젝트](#대표-프로젝트) | [PL](#pl) · [개발자](#개발자) |
 | [회사 자동화 제안 프로젝트](#회사-자동화-제안-프로젝트) | 메디팁 뉴스카드 |
-| [AI를 활용한 개인 프로젝트](#ai를-활용한-개인-프로젝트) | AI 협업 시스템 · DevGuide Lab · 별빛 여관 · DART 주석 작성기 |
+| [AI 아키텍처](#ai-아키텍처) | AI 협업 시스템 · DevGuide Lab |
+| [개인 주제 MVP](#개인-주제-mvp) | 별빛 여관 · DART 주석 작성기 |
 | [교육](#교육) | 메디팁 AI 교육 · 웹 교재와 실습 자료 |
 
 ## 대표 프로젝트
@@ -31,7 +32,7 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 차세대 전자결재 프로젝트 대응을 위해 AI를 활용해 만든 도구입니다. Jira 이슈·팀 일정·주간보고 자동화·웹 메신저를 연결했습니다.
 
-<a href="projects/team-wbs/README.md"><img src="projects/team-wbs/assets/issue-board-redacted.png" alt="팀 업무관리 WBS 실제 이슈 현황을 바탕으로 내부 정보를 가린 화면" width="500"></a>
+<a href="projects/team-wbs/README.md"><img src="projects/team-wbs/assets/team-operations-flow.svg" alt="팀 업무관리 WBS 프로세스: Jira 이슈 가져오기, 담당자와 일정 관리, 후속과 소통, 주간보고 취합" width="780"></a>
 
 ### 개발자
 
@@ -65,27 +66,31 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 ## AI를 활용한 개인 프로젝트
 
-AI로 반복 업무를 줄이거나 에이전트가 협업하는 방식을 설계한 개인 프로젝트입니다.
+에이전트 협업 구조를 설계하는 프로젝트와 개인 주제의 MVP 구현 프로젝트를 구분했습니다.
 
-### [AI 협업 시스템](projects/agent-design/README.md)
+### AI 아키텍처
+
+#### [AI 협업 시스템](projects/agent-design/README.md)
 
 Hermes 역할과 권한, ChatGPT 스킬·규칙 관리, Slack을 통한 로컬 에이전트 연동을 구현·설계한 개인 프로젝트입니다.
 
 <a href="projects/agent-design/README.md"><img src="projects/agent-design/assets/collaboration-map.svg" alt="Hermes 역할, SkillStack, Slack 연동을 나눈 AI 협업 시스템 관계도" width="500"></a>
 
-### [DevGuide Lab](projects/do-guide-dev/README.md)
+#### [DevGuide Lab](projects/do-guide-dev/README.md)
 
 AI 개발에서 설계·구현·리뷰 단계별로 따를 규칙을 만들었습니다. 실제 작업에 적용해 시험하고, 맞지 않는 규칙은 수정한 뒤 다시 확인합니다.
 
 <a href="projects/do-guide-dev/README.md"><img src="projects/do-guide-dev/assets/development-rules-flow.svg" alt="설계·구현·리뷰 규칙을 적용하고 필요 시 수정하는 DevGuide Lab 흐름" width="500"></a>
 
-### [별빛 여관 | RPG 대화형 사주 & 타로 리딩](projects/starlight-inn/README.md)
+### 개인 주제 MVP
+
+#### [별빛 여관 | RPG 대화형 사주 & 타로 리딩](projects/starlight-inn/README.md)
 
 NPC 대화로 고민을 받고, 카드 선택과 규칙 기반 리딩을 실천 퀘스트로 연결하는 인터랙션 프로젝트.
 
 <a href="projects/starlight-inn/README.md"><img src="projects/starlight-inn/assets/saju-profile.png" alt="별빛 여관의 별의 기록 화면" width="500"></a>
 
-### [전자공시(DART) 주석 자동 작성기](projects/dart-footnote/README.md)
+#### [전자공시(DART) 주석 자동 작성기](projects/dart-footnote/README.md)
 
 엑셀 재무 명세서를 검토용 주석 초안으로 변환하고, 담당자가 수정해 Markdown으로 내보내는 도구.
 
