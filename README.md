@@ -42,7 +42,7 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 <a href="projects/scm-allocation/README.md"><img src="projects/scm-allocation/assets/material-to-erp.svg" alt="엑셀 원재료 데이터가 자재와 제품 데이터로 정제되어 ERP에 들어가는 흐름" width="500"></a>
 
-### 회사 연관 프로젝트 · 수주 전 제안
+### 회사 자동화 제안 프로젝트
 
 #### [메디팁 뉴스카드](projects/newscard/README.md)
 
@@ -65,6 +65,18 @@ Hermes 역할과 권한, ChatGPT 스킬·규칙 관리, Slack을 통한 로컬 �
 AI 개발에서 설계·구현·리뷰 단계별로 따를 규칙을 만들었습니다. 실제 작업에 적용해 시험하고, 맞지 않는 규칙은 수정한 뒤 다시 확인합니다.
 
 <a href="projects/do-guide-dev/README.md"><img src="projects/do-guide-dev/assets/development-rules-flow.svg" alt="설계·구현·리뷰 규칙을 적용하고 필요 시 수정하는 -DoGuideDev 흐름" width="500"></a>
+
+### [별빛 여관 | RPG 대화형 사주 & 타로 리딩](projects/starlight-inn/README.md)
+
+NPC 대화로 고민을 받고, 카드 선택과 규칙 기반 리딩을 실천 퀘스트로 연결하는 인터랙션 프로젝트.
+
+<a href="projects/starlight-inn/README.md"><img src="projects/starlight-inn/assets/saju-profile.png" alt="별빛 여관의 별의 기록 화면" width="500"></a>
+
+### [전자공시(DART) 주석 자동 작성기](projects/dart-footnote/README.md)
+
+엑셀 재무 명세서를 검토용 주석 초안으로 변환하고, 담당자가 수정해 Markdown으로 내보내는 도구.
+
+<a href="projects/dart-footnote/README.md"><img src="projects/dart-footnote/assets/dart-overview.png" alt="DART 주석 자동 작성기 홈 화면" width="500"></a>
 
 ## 교육
 
