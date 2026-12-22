@@ -12,6 +12,12 @@
 
 예를 들어 반복 업무를 그룹화·검토·전달까지 같은 방식으로 진행하려면 입력과 결과 기준을 스킬에 담고, 실행 시점은 ChatGPT 예약에서 관리합니다. **Git에 보관한 패키지와 설정은 실제 ChatGPT 등록·활성 상태와 구분**합니다. 저장소에 변경을 올렸다고 스킬이 다시 설치되거나 예약이 바뀌지는 않습니다.
 
+## 제어 흐름도와 관계도
+
+![ChatGPT 업무 실행과 Git 자산 갱신을 나란히 비교](assets/skill-stack-control.svg)
+
+![업무 방법·전문 기법·운영규칙·플랫폼 자산과 ChatGPT 등록본의 관계](assets/skill-stack-relationship.svg)
+
 ## ChatGPT 플러그인 화면
 
 ![개선설계, 개선반영, 교재빌더 등이 표시된 ChatGPT 플러그인 목록](assets/skillstack-plugins.png)

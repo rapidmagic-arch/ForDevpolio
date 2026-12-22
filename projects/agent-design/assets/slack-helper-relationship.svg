@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364" role="img" aria-labelledby="title desc">
+<title id="title">SlackMsgHelper-Hermes | 대화·실행 구성</title><desc id="desc">ChatGPT가 Slack 스레드에 인계를 올리고, Windows 데몬이 Socket Mode로 수신해 Hermes CLI를 호출한다. Hermes Bot 이름으로 결과를 동일 스레드에 돌려준다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
+<rect x="1" y="1" width="898" height="362" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
+<text x="24" y="34" font-size="23" font-weight="700">SlackMsgHelper-Hermes | 대화·실행 구성</text>
+<text x="25" y="58" font-size="14" fill="#456071">Slack은 인계·회신 통로, Windows 데몬은 실행 중계</text>
+<rect x="30" y="96" width="215" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="137.5" y="124" text-anchor="middle" font-size="17" font-weight="700">일반 ChatGPT 채팅</text><text x="137.5" y="145" text-anchor="middle" font-size="13" fill="#456071">작업 요청·인계 결정</text>
+<rect x="343" y="96" width="216" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="451" y="124" text-anchor="middle" font-size="17" font-weight="700">Slack 원래 스레드</text><text x="451" y="145" text-anchor="middle" font-size="13" fill="#456071">인계와 결과가 함께 보임</text>
+<path d="M250 130H335" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="294" y="120" text-anchor="middle" font-size="13" font-weight="600" fill="#426171">요청</text>
+<rect x="18" y="195" width="864" height="133" rx="12" fill="#eaf5f1"/><text x="31" y="216" text-anchor="start" font-size="13" font-weight="600" fill="#426171">Windows · 실제 실행 위치</text>
+<rect x="251" y="237" width="245" height="68" rx="10" fill="#fff4df" stroke="#e2c28c"/><text x="373.5" y="265" text-anchor="middle" font-size="17" font-weight="700">Helper 데몬</text><text x="373.5" y="286" text-anchor="middle" font-size="13" fill="#456071">요청 확인과 실행 중계</text>
+<rect x="612" y="237" width="230" height="68" rx="10" fill="#e5f4ee" stroke="#9ac9b6"/><text x="727" y="265" text-anchor="middle" font-size="17" font-weight="700">Hermes CLI</text><text x="727" y="286" text-anchor="middle" font-size="13" fill="#456071">로컬 작업 실행</text>
+<path d="M397 164V207H342V230" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="231" y="197" text-anchor="start" font-size="13" font-weight="600" fill="#426171">Socket Mode 수신</text>
+<path d="M502 254H602" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="548" y="244" text-anchor="middle" font-size="13" font-weight="600" fill="#426171">호출</text>
+<path d="M606 281H504" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="552" y="307" text-anchor="middle" font-size="13" font-weight="600" fill="#426171">결과</text>
+<path d="M460 237V215H507V172" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="523" y="207" text-anchor="start" font-size="13" font-weight="600" fill="#426171">Hermes Bot 회신</text>
+<text x="31" y="351" text-anchor="start" font-size="13" font-weight="600" fill="#426171">Helper는 대화 에이전트가 아닙니다. Hermes 실행 권한은 별도 범위를 따릅니다.</text>
+</g></svg>

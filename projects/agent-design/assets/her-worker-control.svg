@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">HerWorkerConnect | 작업 제어 흐름</title><desc id="desc">요청의 범위를 정하고 Kanban 카드로 위임해 Maker가 구현 및 자체 검증을 수행. 독립 검토가 필요할 때만 Watcher에게 전달하고 결과를 정리한다. 병합과 배포 승인은 별개.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
+<rect x="1" y="1" width="898" height="328" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
+<text x="24" y="34" font-size="23" font-weight="700">HerWorkerConnect | 작업 제어 흐름</text>
+<text x="25" y="58" font-size="14" fill="#456071">구현 예시: 독립 검토는 작업 조건에 따라 적용</text>
+<rect x="30" y="87" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="122.5" y="115" text-anchor="middle" font-size="17" font-weight="700">요청 접수</text><text x="122.5" y="136" text-anchor="middle" font-size="13" fill="#456071">목표와 제외 범위</text>
+<path d="M220 121H243" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="250" y="87" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="342.5" y="115" text-anchor="middle" font-size="17" font-weight="700">Default</text><text x="342.5" y="136" text-anchor="middle" font-size="13" fill="#456071">작업 범위·완료 기준</text>
+<path d="M440 121H463" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="470" y="87" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="562.5" y="115" text-anchor="middle" font-size="17" font-weight="700">Hermes Kanban</text><text x="562.5" y="136" text-anchor="middle" font-size="13" fill="#456071">담당자 지정·인계</text>
+<path d="M660 121H683" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="690" y="87" width="185" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="782.5" y="115" text-anchor="middle" font-size="17" font-weight="700">Maker</text><text x="782.5" y="136" text-anchor="middle" font-size="13" fill="#456071">구현·자체 검증</text>
+<path d="M782 155V186H570V220" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="642" y="179" text-anchor="start" font-size="13" font-weight="600" fill="#426171">독립 검토 필요</text>
+<path d="M782 155V220" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="796" y="204" text-anchor="start" font-size="13" font-weight="600" fill="#426171">불필요</text>
+<rect x="475" y="225" width="190" height="68" rx="10" fill="#fff4df" stroke="#e2c28c"/><text x="570" y="253" text-anchor="middle" font-size="17" font-weight="700">Watcher</text><text x="570" y="274" text-anchor="middle" font-size="13" fill="#456071">독립 검토·근거 기록</text>
+<path d="M671 259H687" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="692" y="225" width="180" height="68" rx="10" fill="#e5f4ee" stroke="#9ac9b6"/><text x="782" y="253" text-anchor="middle" font-size="17" font-weight="700">결과 정리</text><text x="782" y="274" text-anchor="middle" font-size="13" fill="#456071">미충족 시 해당 후속 보류</text>
+<text x="27" y="315" text-anchor="start" font-size="13" font-weight="600" fill="#426171">단순 요청은 Default가 직접 처리할 수 있으며, 검토 통과는 병합·배포 승인이 아닙니다.</text>
+</g></svg>

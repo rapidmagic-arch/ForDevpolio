@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+<title id="title">HerWorkerConnect | 역할·작업공간 관계</title><desc id="desc">공통 설정과 역할별 설정을 이용하는 다섯 프로파일을 Hermes Kanban으로 배정한다. 공통 Git 원본과 카드별 작업 트리를 분리한다.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
+<rect x="1" y="1" width="898" height="348" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
+<text x="24" y="34" font-size="23" font-weight="700">HerWorkerConnect | 역할·작업공간 관계</text>
+<text x="25" y="58" font-size="14" fill="#456071">공통 설정은 공유하고, 작업 책임과 실제 변경 권한은 분리</text>
+<rect x="31" y="87" width="253" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="157.5" y="115" text-anchor="middle" font-size="17" font-weight="700">공통 운영 기준</text><text x="157.5" y="136" text-anchor="middle" font-size="13" fill="#456071">공통 스킬·채널별 도구</text>
+<rect x="323" y="87" width="253" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="449.5" y="115" text-anchor="middle" font-size="17" font-weight="700">Hermes Kanban</text><text x="449.5" y="136" text-anchor="middle" font-size="13" fill="#456071">공용 작업판·담당자와 상태</text>
+<rect x="616" y="87" width="253" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="742.5" y="115" text-anchor="middle" font-size="17" font-weight="700">프로파일별 설정</text><text x="742.5" y="136" text-anchor="middle" font-size="13" fill="#456071">역할 지침·개별 스킬</text>
+<path d="M157 155V185" fill="none" stroke="#63828d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M742 155V185" fill="none" stroke="#63828d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M449 155V189M104 189H796" fill="none" stroke="#42667a" stroke-width="2"/>
+<path d="M104 189V214" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="28" y="219" width="152" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="104" y="247" text-anchor="middle" font-size="17" font-weight="700">Default</text><text x="104" y="268" text-anchor="middle" font-size="13" fill="#456071">조정</text>
+<path d="M277 189V214" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="201" y="219" width="152" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="277" y="247" text-anchor="middle" font-size="17" font-weight="700">Maker</text><text x="277" y="268" text-anchor="middle" font-size="13" fill="#456071">구현</text>
+<path d="M450 189V214" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="374" y="219" width="152" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="450" y="247" text-anchor="middle" font-size="17" font-weight="700">Watcher</text><text x="450" y="268" text-anchor="middle" font-size="13" fill="#456071">독립 검토</text>
+<path d="M623 189V214" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="547" y="219" width="152" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="623" y="247" text-anchor="middle" font-size="17" font-weight="700">Servant</text><text x="623" y="268" text-anchor="middle" font-size="13" fill="#456071">반복 운영</text>
+<path d="M796 189V214" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="720" y="219" width="152" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="796" y="247" text-anchor="middle" font-size="17" font-weight="700">Librarian</text><text x="796" y="268" text-anchor="middle" font-size="13" fill="#456071">조사·지식</text>
+<text x="31" y="319" text-anchor="start" font-size="13" font-weight="600" fill="#426171">작업 공간: 공통 Git 원본은 하나로 유지하고, Git 변경은 카드별 Worktree에서 수행</text>
+</g></svg>
