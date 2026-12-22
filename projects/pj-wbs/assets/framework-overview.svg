@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="305" viewBox="0 0 940 305" role="img" aria-labelledby="title desc"><title id="title">PJ-WBS 운영 문서와 저장소 구조</title><desc id="desc">첨부한 README 핵심 원칙과 저장소의 대표 폴더를 재구성. 승인과 검증을 분리하고 변경을 ID로 추적한다. 변경, 설계, 운영 문서와 절차 폴더가 표시된다.</desc><g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif"><rect x="1" y="1" width="938" height="303" rx="16" fill="#f7fafc" stroke="#d3dfe7"/>
+<text x="24" y="36" font-size="22" font-weight="740" fill="#1b3852">PJ-WBS | 운영 문서와 저장소 구조</text>
+<rect x="773" y="14" width="136" height="26" rx="8" fill="#e7f3ed" stroke="none"/>
+<text x="786" y="32" font-size="12" font-weight="700" fill="#286755">포트폴리오용 재구성</text>
+<rect x="24" y="55" width="444" height="222" rx="8" fill="#fff" stroke="#d3dfe7"/>
+<rect x="484" y="55" width="430" height="222" rx="8" fill="#fff" stroke="#d3dfe7"/>
+<text x="43" y="84" font-size="17" font-weight="730" fill="#1b3852">README · 개발 기준</text>
+<text x="503" y="84" font-size="17" font-weight="730" fill="#1b3852">저장소 · 대표 폴더</text>
+<rect x="43" y="98" width="405" height="45" rx="8" fill="#edf4f8" stroke="none"/>
+<text x="55" y="117" font-size="14" font-weight="710" fill="#1b3852">승인과 검증 분리</text>
+<text x="55" y="135" font-size="12" font-weight="500" fill="#48657d">사람의 승인과 테스트 근거를 따로 기록</text>
+<rect x="43" y="150" width="405" height="45" rx="8" fill="#f3f7fa" stroke="none"/>
+<text x="55" y="169" font-size="14" font-weight="710" fill="#1b3852">변경을 ID로 추적</text>
+<text x="55" y="187" font-size="12" font-weight="500" fill="#48657d">독립적인 변경마다 CHANGE ID를 사용</text>
+<rect x="43" y="202" width="405" height="45" rx="8" fill="#edf4f8" stroke="none"/>
+<text x="55" y="221" font-size="14" font-weight="710" fill="#1b3852">설계 의미 유지</text>
+<text x="55" y="239" font-size="12" font-weight="500" fill="#48657d">구현이 승인된 설계 범위를 임의로 바꾸지 않음</text>
+<rect x="503" y="99" width="392" height="31" rx="8" fill="#eef4f8" stroke="none"/>
+<text x="515" y="120" font-size="14" font-weight="710" fill="#235489">changes/</text>
+<text x="685" y="120" font-size="13" font-weight="500" fill="#405f77">변경 카드와 근거</text>
+<rect x="503" y="137" width="392" height="31" rx="8" fill="#f7fafc" stroke="none"/>
+<text x="515" y="158" font-size="14" font-weight="710" fill="#235489">design/</text>
+<text x="685" y="158" font-size="13" font-weight="500" fill="#405f77">설계 문서</text>
+<rect x="503" y="175" width="392" height="31" rx="8" fill="#eef4f8" stroke="none"/>
+<text x="515" y="196" font-size="14" font-weight="710" fill="#235489">docs/</text>
+<text x="685" y="196" font-size="13" font-weight="500" fill="#405f77">운영 정책과 흐름</text>
+<rect x="503" y="213" width="392" height="31" rx="8" fill="#f7fafc" stroke="none"/>
+<text x="515" y="234" font-size="14" font-weight="710" fill="#235489">ops/runbooks/</text>
+<text x="685" y="234" font-size="13" font-weight="500" fill="#405f77">운영 절차</text></g></svg>
