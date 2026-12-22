@@ -1,4 +1,4 @@
-# SlackMsgHelper-Hermes | 일반 ChatGPT 채팅과 로컬 Hermes를 Slack으로 연결
+# 슬랙 기반 에이전트 연동
 
 [AI 협업 시스템](README.md) · [포트폴리오 홈](../../README.md)
 
@@ -23,3 +23,7 @@
 프로그램 창을 닫는 것과 데몬을 중단하는 일은 분리했습니다. 중단할 때는 중계 프로그램이 시작한 프로세스만 종료합니다.
 
 이 방식은 일반 ChatGPT 채팅 전체를 자동 감시하거나 Slack 대화를 ChatGPT로 자동 복사하는 방식이 아닙니다. 사용자가 맡긴 작업의 인계 한 건을 중계합니다.
+
+---
+
+출처 레포: `SlackMsgHelper-Hermes`

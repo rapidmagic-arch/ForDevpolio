@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
-<title id="title">SlackMsgHelper-Hermes | 메시지 제어 흐름</title><desc id="desc">ChatGPT의 명시적인 인계를 Slack이 전달. Windows 데몬이 유효한 요청을 확인해 Hermes CLI를 실행하고 같은 Slack 스레드에 회신한다. 결과 메시지는 재실행하지 않는다.</desc>
+<title id="title">슬랙 기반 에이전트 연동 | 메시지 제어 흐름</title><desc id="desc">ChatGPT의 명시적인 인계를 Slack이 전달. Windows 데몬이 유효한 요청을 확인해 Hermes CLI를 실행하고 같은 Slack 스레드에 회신한다. 결과 메시지는 재실행하지 않는다.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
 <rect x="1" y="1" width="898" height="308" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
 <g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
-<text x="24" y="34" font-size="23" font-weight="700">SlackMsgHelper-Hermes | 메시지 제어 흐름</text>
+<text x="24" y="34" font-size="23" font-weight="700">슬랙 기반 에이전트 연동 | 메시지 제어 흐름</text>
 <text x="25" y="58" font-size="14" fill="#456071">일반 ChatGPT에서 맡긴 작업을 로컬 Hermes에 전달</text>
 <rect x="26" y="90" width="151" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="101.5" y="118" text-anchor="middle" font-size="17" font-weight="700">ChatGPT</text><text x="101.5" y="139" text-anchor="middle" font-size="13" fill="#456071">맡길 작업 결정</text>
 <path d="M182 124H193" fill="none" stroke="#42667a" stroke-width="2"  marker-end="url(#arrow)"/>

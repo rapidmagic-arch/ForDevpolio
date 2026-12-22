@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
-<title id="title">HerWorkerConnect | 역할·작업공간 관계</title><desc id="desc">공통 설정과 역할별 설정을 이용하는 다섯 프로파일을 Hermes Kanban으로 배정한다. 공통 Git 원본과 카드별 작업 트리를 분리한다.</desc>
+<title id="title">멀티 에이전트 역할·권한 설계 | 역할·작업공간 관계</title><desc id="desc">공통 설정과 역할별 설정을 이용하는 다섯 프로파일을 Hermes Kanban으로 배정한다. 공통 Git 원본과 카드별 작업 트리를 분리한다.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
 <rect x="1" y="1" width="898" height="348" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
 <g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
-<text x="24" y="34" font-size="23" font-weight="700">HerWorkerConnect | 역할·작업공간 관계</text>
+<text x="24" y="34" font-size="23" font-weight="700">멀티 에이전트 역할·권한 설계 | 역할·작업공간 관계</text>
 <text x="25" y="58" font-size="14" fill="#456071">공통 설정은 공유하고, 작업 책임과 실제 변경 권한은 분리</text>
 <rect x="31" y="87" width="253" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="157.5" y="115" text-anchor="middle" font-size="17" font-weight="700">공통 운영 기준</text><text x="157.5" y="136" text-anchor="middle" font-size="13" fill="#456071">공통 스킬·채널별 도구</text>
 <rect x="323" y="87" width="253" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="449.5" y="115" text-anchor="middle" font-size="17" font-weight="700">Hermes Kanban</text><text x="449.5" y="136" text-anchor="middle" font-size="13" fill="#456071">공용 작업판·담당자와 상태</text>

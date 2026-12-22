@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="364" viewBox="0 0 900 364" role="img" aria-labelledby="title desc">
-<title id="title">SlackMsgHelper-Hermes | 대화·실행 구성</title><desc id="desc">ChatGPT가 Slack 스레드에 인계를 올리고, Windows 데몬이 Socket Mode로 수신해 Hermes CLI를 호출한다. Hermes Bot 이름으로 결과를 동일 스레드에 돌려준다.</desc>
+<title id="title">슬랙 기반 에이전트 연동 | 대화·실행 구성</title><desc id="desc">ChatGPT가 Slack 스레드에 인계를 올리고, Windows 데몬이 Socket Mode로 수신해 Hermes CLI를 호출한다. Hermes Bot 이름으로 결과를 동일 스레드에 돌려준다.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
 <rect x="1" y="1" width="898" height="362" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
 <g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
-<text x="24" y="34" font-size="23" font-weight="700">SlackMsgHelper-Hermes | 대화·실행 구성</text>
+<text x="24" y="34" font-size="23" font-weight="700">슬랙 기반 에이전트 연동 | 대화·실행 구성</text>
 <text x="25" y="58" font-size="14" fill="#456071">Slack은 인계·회신 통로, Windows 데몬은 실행 중계</text>
 <rect x="30" y="96" width="215" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="137.5" y="124" text-anchor="middle" font-size="17" font-weight="700">일반 ChatGPT 채팅</text><text x="137.5" y="145" text-anchor="middle" font-size="13" fill="#456071">작업 요청·인계 결정</text>
 <rect x="343" y="96" width="216" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="451" y="124" text-anchor="middle" font-size="17" font-weight="700">Slack 원래 스레드</text><text x="451" y="145" text-anchor="middle" font-size="13" fill="#456071">인계와 결과가 함께 보임</text>

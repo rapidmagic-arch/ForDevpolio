@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365" role="img" aria-labelledby="title desc">
-<title id="title">SkillStack | 자료와 실행 자산 관계</title><desc id="desc">Git 저장소에서 Manual, Craft Library, 운영규칙, 플랫폼 자산을 구분한다. ChatGPT 환경은 별도로 등록된 스킬 및 실제 예약을 실행한다.</desc>
+<title id="title">업무 방법·전문 기법·스킬의 관계</title><desc id="desc">Git 저장소에서 Manual, Craft Library, 운영규칙, 플랫폼 자산을 구분한다. 실행 환경은 별도로 등록된 스킬과 활성 예약을 실행한다.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="m0 0 10 5-10 5z" fill="#42667a"/></marker></defs>
 <rect x="1" y="1" width="898" height="363" rx="17" fill="#f8fafb" stroke="#d4e0e7"/>
 <g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#17354a">
-<text x="24" y="34" font-size="23" font-weight="700">SkillStack | 자료와 실행 자산 관계</text>
-<text x="25" y="58" font-size="14" fill="#456071">업무 지식과 실제 등록본은 같은 것이 아닙니다</text>
-<rect x="18" y="77" width="864" height="115" rx="12" fill="#eff4f7"/><text x="31" y="98" text-anchor="start" font-size="13" font-weight="600" fill="#426171">SkillStack · Git에 버전 관리</text>
-<rect x="30" y="107" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="122.5" y="135" text-anchor="middle" font-size="17" font-weight="700">Manual</text><text x="122.5" y="156" text-anchor="middle" font-size="13" fill="#456071">업무 방법</text>
-<rect x="250" y="107" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="342.5" y="135" text-anchor="middle" font-size="17" font-weight="700">Craft Library</text><text x="342.5" y="156" text-anchor="middle" font-size="13" fill="#456071">분야별 기법</text>
+<text x="24" y="34" font-size="23" font-weight="700">업무 방법·전문 기법·스킬의 관계</text>
+<text x="25" y="58" font-size="14" fill="#456071">필요한 전문 자료를 선택하고 실제 실행 스킬은 별도로 관리</text>
+<rect x="18" y="77" width="864" height="115" rx="12" fill="#eff4f7"/><text x="31" y="98" text-anchor="start" font-size="13" font-weight="600" fill="#426171">전문 업무 자산 · Git 버전 관리</text>
+<rect x="30" y="107" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="122.5" y="135" text-anchor="middle" font-size="17" font-weight="700">업무 방법론</text><text x="122.5" y="156" text-anchor="middle" font-size="13" fill="#456071">업무 방법</text>
+<rect x="250" y="107" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="342.5" y="135" text-anchor="middle" font-size="17" font-weight="700">전문 기법·사례</text><text x="342.5" y="156" text-anchor="middle" font-size="13" fill="#456071">분야별 기법</text>
 <rect x="470" y="107" width="185" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="562.5" y="135" text-anchor="middle" font-size="17" font-weight="700">운영규칙</text><text x="562.5" y="156" text-anchor="middle" font-size="13" fill="#456071">조건·권한·관리</text>
-<rect x="690" y="107" width="185" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="782.5" y="135" text-anchor="middle" font-size="17" font-weight="700">OpenAI 자산</text><text x="782.5" y="156" text-anchor="middle" font-size="13" fill="#456071">패키지·예약 설정</text>
+<rect x="690" y="107" width="185" height="68" rx="10" fill="#e7f1f8" stroke="#a6c8db"/><text x="782.5" y="135" text-anchor="middle" font-size="17" font-weight="700">플랫폼 실행 자산</text><text x="782.5" y="156" text-anchor="middle" font-size="13" fill="#456071">패키지·예약 설정</text>
 <path d="M783 175V210H682V244" fill="none" stroke="#63828d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
 <text x="695" y="227" text-anchor="start" font-size="13" font-weight="600" fill="#426171">필요 시 별도 반영</text>
 <rect x="30" y="250" width="394" height="68" rx="10" fill="#fff" stroke="#c3d3dc"/><text x="227" y="278" text-anchor="middle" font-size="17" font-weight="700">업무에서 참고할 자료</text><text x="227" y="299" text-anchor="middle" font-size="13" fill="#456071">방법·기법·규칙을 목적에 맞게 선택</text>
 <path d="M123 175V210H563 M343 175V210 M563 175V210" fill="none" stroke="#63828d" stroke-width="2" stroke-dasharray="5 4"/><path d="M227 210V244" fill="none" stroke="#63828d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
-<rect x="474" y="250" width="381" height="68" rx="10" fill="#e5f4ee" stroke="#9ac9b6"/><text x="664.5" y="278" text-anchor="middle" font-size="17" font-weight="700">ChatGPT 실행 환경</text><text x="664.5" y="299" text-anchor="middle" font-size="13" fill="#456071">실제 등록된 스킬과 활성 예약을 실행</text>
+<rect x="474" y="250" width="381" height="68" rx="10" fill="#e5f4ee" stroke="#9ac9b6"/><text x="664.5" y="278" text-anchor="middle" font-size="17" font-weight="700">등록된 스킬 실행 환경</text><text x="664.5" y="299" text-anchor="middle" font-size="13" fill="#456071">실제 등록된 스킬과 활성 예약을 실행</text>
 <text x="31" y="341" text-anchor="start" font-size="13" font-weight="600" fill="#426171">점선: 필요한 참조 또는 별도 반영. Git은 실행 환경 자체가 아닙니다.</text>
 </g></svg>
