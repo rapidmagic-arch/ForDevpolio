@@ -6,35 +6,37 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 프로젝트 제목이나 대표 이미지를 누르면 맡은 일과 프로세스 흐름을 볼 수 있습니다.
 
-## 대표 프로젝트 · 이력 기반
+## 대표 프로젝트
 
-현업에서 맡은 개발·운영과 프로젝트 리딩 사례입니다.
+### PL
 
-### [해외 생산기지 SCM](projects/scm-shipping/README.md)
-
-출하 파트 개발을 1인 담당했습니다. 배차 입력과 엑셀 정리를 연결해 **한 달치 수작업을 평균 5일로** 줄였습니다.
-
-<a href="projects/scm-shipping/README.md"><img src="projects/scm-shipping/assets/dispatch-flow.svg" alt="해외 생산기지 SCM 배차 업무 개선 전후" width="500"></a>
-
-### [차세대 결제 시스템 PL](projects/payments-pl/README.md)
+#### [차세대 결제 시스템 PL](projects/payments-pl/README.md) · 오토에버
 
 **해외법인 오픈 준비·대응**과 React 신규 화면 개발을 병행했습니다.
 
 <a href="projects/payments-pl/README.md"><img src="projects/payments-pl/assets/approval-form-example.svg" alt="전자결재 진행함과 투자 PR 인쇄 화면 재구성" width="500"></a>
 
-### [팀 업무관리 WBS](projects/team-wbs/README.md)
+#### [팀 업무관리 WBS](projects/team-wbs/README.md)
 
 차세대 시스템 프로젝트와 연계해 팀원별 Jira 이슈·일정·주간보고·소통을 한곳에서 관리한 업무 도구.
 
 <a href="projects/team-wbs/README.md"><img src="projects/team-wbs/assets/issue-board-example.svg" alt="팀 업무관리 WBS의 이슈 현황 예시" width="500"></a>
 
-### [AI 개발 지원 플랫폼](projects/ai-dev-platform/README.md)
+### 개발자
+
+#### [해외 생산기지 SCM](projects/scm-shipping/README.md) · POSCO AX
+
+출하 파트 개발을 1인 담당했습니다. 배차 입력과 엑셀 정리를 연결해 **한 달치 수작업을 평균 5일로** 줄였습니다.
+
+<a href="projects/scm-shipping/README.md"><img src="projects/scm-shipping/assets/dispatch-flow.svg" alt="해외 생산기지 SCM 배차 업무 개선 전후" width="500"></a>
+
+#### [AI 개발 지원 플랫폼](projects/ai-dev-platform/README.md) · POSCO AX
 
 데이터 딕셔너리와 화면 설계의 JSON·SVG 변환, 흐름도·DB 설계 도구.
 
 <a href="projects/ai-dev-platform/README.md"><img src="projects/ai-dev-platform/assets/design-export-flow.svg" alt="화면 설계를 JSON과 SVG로 변환하는 프로세스" width="500"></a>
 
-### [구입재·충당 재구축](projects/scm-allocation/README.md)
+#### [구입재·충당 재구축](projects/scm-allocation/README.md) · POSCO AX
 
 기존 1:1 작업을 다건 처리로 바꾸고, 조건에 맞는 건만 자동 처리.
 
