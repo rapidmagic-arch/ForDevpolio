@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="263" viewBox="0 0 940 263" role="img" aria-labelledby="title desc">
+<title id="title">구입재·충당 데이터 흐름: 해외 그룹의 엑셀에서 ERP까지</title>
+<desc id="desc">해외 그룹의 재료·성분 엑셀 업로드, 사내 기준에 따른 원재료의 자재 변환, 제품 데이터 구성, 최종 정제, ERP 관리. 구입재는 다건 처리하고 충당은 정해진 조건을 만족한 건만 자동 처리한다.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 10 5-10 5z" fill="#45677d"/></marker></defs>
+<rect x="1" y="1" width="938" height="261" rx="16" fill="#f7fafc" stroke="#d6e0e8"/>
+<g font-family="'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif" fill="#183750">
+<text x="24" y="36" font-size="23" font-weight="700">해외 그룹의 엑셀에서 ERP 제품 데이터까지</text>
+<text x="25" y="61" font-size="14" fill="#456071">입력 데이터에 내부 기준을 적용하고, 관리 가능한 제품 데이터로 정리합니다.</text>
+<rect x="23" y="82" width="152" height="101" rx="11" fill="#fff" stroke="#ccdae4"/><text x="99" y="113" text-anchor="middle" font-size="17" font-weight="700">해외 그룹</text><text x="99" y="140" text-anchor="middle" font-size="13" fill="#456071">재료·성분 데이터를</text><text x="99" y="158" text-anchor="middle" font-size="13" fill="#456071">엑셀로 업로드</text>
+<path d="M182 132H203" fill="none" stroke="#45677d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="209" y="82" width="152" height="101" rx="11" fill="#fff" stroke="#ccdae4"/><text x="285" y="113" text-anchor="middle" font-size="17" font-weight="700">사내 자재로 변환</text><text x="285" y="140" text-anchor="middle" font-size="13" fill="#456071">포스코 내부 기준을 적용해</text><text x="285" y="158" text-anchor="middle" font-size="13" fill="#456071">원재료를 자재로 변환</text>
+<path d="M368 132H389" fill="none" stroke="#45677d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="395" y="82" width="152" height="101" rx="11" fill="#fff" stroke="#ccdae4"/><text x="471" y="113" text-anchor="middle" font-size="17" font-weight="700">제품 데이터 구성</text><text x="471" y="140" text-anchor="middle" font-size="13" fill="#456071">변환된 자재를 바탕으로</text><text x="471" y="158" text-anchor="middle" font-size="13" fill="#456071">제품 데이터 구성</text>
+<path d="M554 132H575" fill="none" stroke="#45677d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="581" y="82" width="152" height="101" rx="11" fill="#fff" stroke="#ccdae4"/><text x="657" y="113" text-anchor="middle" font-size="17" font-weight="700">최종 데이터 정제</text><text x="657" y="140" text-anchor="middle" font-size="13" fill="#456071">ERP에서 관리할 수 있게</text><text x="657" y="158" text-anchor="middle" font-size="13" fill="#456071">최종 데이터 정제</text>
+<path d="M740 132H761" fill="none" stroke="#45677d" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="767" y="82" width="152" height="101" rx="11" fill="#e5f4ee" stroke="#a0cbbb"/><text x="843" y="113" text-anchor="middle" font-size="17" font-weight="700">ERP 관리</text><text x="843" y="140" text-anchor="middle" font-size="13" fill="#456071">정제된 제품 데이터를</text><text x="843" y="158" text-anchor="middle" font-size="13" fill="#456071">ERP에서 관리</text>
+<rect x="24" y="203" width="891" height="40" rx="8" fill="#e9f4f0"/>
+<text x="39" y="228" font-size="14" font-weight="650" fill="#24594d">처리 방식: 1:1 입력을 다건 처리로 개편 · 충당은 조건을 만족한 건만 자동 처리</text>
+</g>
+</svg>
