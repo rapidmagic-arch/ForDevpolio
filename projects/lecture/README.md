@@ -12,4 +12,4 @@
 - 복사할 프롬프트와 첨부할 예제 파일을 분리했습니다. 회의록 실습에서는 가상 원문을 첨부하고 스킬을 실행해 결과를 검토합니다.
 - 자동화 실습은 자료 찾기, 카드 제작·검토, 스킬 만들기, 예약, 사용자 승인 후 발송까지 한 업무로 연결했습니다.
 
-[웹 교재](https://github.com/rapidmagic-arch/MediTipAIGuide) · [자동화 실습](https://github.com/rapidmagic-arch/MediTipAIGuide/blob/main/pages/automation.html)
+[교육 구성](curriculum.md) · [업무 자동화 실습지](automation-workshop.md)

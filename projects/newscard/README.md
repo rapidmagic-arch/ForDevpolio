@@ -17,4 +17,4 @@
 
 담당자가 기사 후보를 검토하고, 추천 내용을 수정한 뒤, 확정된 회차를 메일용 HTML로 내보낼 수 있는 로컬 MVP를 만들었습니다. 핵심은 **원문을 재확인해도 편집자의 제목·요약·수록 결정은 남는다는 점**입니다. 외부 메일 발송은 도구 범위에 포함하지 않았습니다.
 
-- [사용자 매뉴얼](https://github.com/rapidmagic-arch/MakeNewsCard/blob/main/USER_MANUAL.md) · [구성도](architecture.md) · [테스트 결과](validation.md)
+- [편집 흐름과 예시](editorial-workflow.md) · [구성도](architecture.md) · [테스트 결과](validation.md)
