@@ -2,6 +2,8 @@
 
 **ERP·SCM 프로젝트 리드 · 업무 자동화 개발자**
 
+업데이트: 2026년 12월 22일
+
 ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 반복 작업을 시스템으로 연결하고, 자동화 결과는 담당자가 직접 검토하고 결정할 수 있게 설계합니다.
 
 프로젝트 제목이나 대표 이미지를 누르면 맡은 일과 프로세스 흐름을 볼 수 있습니다.
@@ -23,13 +25,13 @@ ERP·SCM 시스템을 17년 넘게 개발하고 운영했습니다. 현장의 �
 
 **해외법인 오픈 준비·대응**과 React 신규 화면 개발을 병행했습니다.
 
-<a href="projects/payments-pl/README.md"><img src="projects/payments-pl/assets/approval-form-example.svg" alt="전자결재 진행함과 투자 PR 인쇄 화면 재구성" width="500"></a>
+<a href="projects/payments-pl/README.md"><img src="projects/payments-pl/assets/approval-home.png" alt="전자결재 홈 실화면: 결재함과 즐겨 찾는 양식, 문서 재사용" width="500"></a>
 
 #### [팀 업무관리 WBS](projects/team-wbs/README.md)
 
 차세대 전자결재 프로젝트 대응을 위해 AI를 활용해 만든 도구입니다. Jira 이슈·팀 일정·주간보고 자동화·웹 메신저를 연결했습니다.
 
-<a href="projects/team-wbs/README.md"><img src="projects/team-wbs/assets/issue-board-example.svg" alt="팀 업무관리 WBS의 이슈 현황 예시" width="500"></a>
+<a href="projects/team-wbs/README.md"><img src="projects/team-wbs/assets/issue-board-redacted.png" alt="팀 업무관리 WBS 실제 이슈 현황을 바탕으로 내부 정보를 가린 화면" width="500"></a>
 
 ### 개발자
 
