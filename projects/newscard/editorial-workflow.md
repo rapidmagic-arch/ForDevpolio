@@ -1,6 +1,6 @@
 # MakeNewsCard 편집 흐름
 
-[프로젝트 개요](README.md) · [구성도](architecture.md) · [테스트 결과](validation.md)
+[프로젝트 개요](README.md) · [구성도](architecture.md)
 
 ## 회차를 확정하기까지
 
